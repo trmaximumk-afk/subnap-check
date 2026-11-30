@@ -1,19 +1,12 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "15:24",
+  "date": "2026-12-01",
+  "generated_at": "05:00",
   "summary": {
     "new": 0,
-    "withdrawn": 1,
+    "withdrawn": 0,
     "changed": 0
   },
-  "changes": [
-    {
-      "name": "이현진",
-      "kind": "withdrawn",
-      "label": "퇴원",
-      "detail": "중3 호수돈여자중학교"
-    }
-  ],
+  "changes": [],
   "excel_mismatch": [],
-  "excel_generated": "프라임K수학_시간표학생배치_최신_20261130.xlsx"
+  "excel_generated": null
 }
