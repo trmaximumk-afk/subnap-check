@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:00",
+  "updated_at": "2026-12-27 05:00",
   "count": 14,
   "students": [
     {
@@ -171,5 +171,18 @@
       "teacher": null
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "김하윤",
+      "grade": "중3",
+      "school": "",
+      "cls": "특별반",
+      "mother": "01066328416",
+      "father": null,
+      "phone": "01066328416",
+      "regDate": "20261226",
+      "encNo": "63756941595a3371447745766f2f72626b31465075513d3d",
+      "teacher": null
+    }
+  ]
 }
