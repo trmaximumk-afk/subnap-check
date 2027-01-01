@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>프라임K 교적 대시보드</title>
+<style>body{font-family:-apple-system,'Noto Sans KR',sans-serif;background:#f2f4f7;color:#1a2744;padding:18vh 24px;line-height:1.7}a{color:#1a2744;font-weight:700}</style></head><body>
+<p>대시보드 주소가 바뀌었습니다.<br><a id="a" href="https://primek-dashboard.vercel.app/">새 주소로 가기</a></p>
+<script>
+// 이 기기에 남은 '보냄' 표시만 새 주소로 옮긴다
+var d={};try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^(pay_sent_|ny2027_sent_|cs_sent_|sm_sent_|winter_admin_key$)/.test(k))d[k]=localStorage.getItem(k)}}catch(e){}
+var u="https://primek-dashboard.vercel.app/"+(Object.keys(d).length?"#mv="+encodeURIComponent(JSON.stringify(d)):"");
+document.getElementById("a").href=u;location.replace(u);
+</script></body></html>
